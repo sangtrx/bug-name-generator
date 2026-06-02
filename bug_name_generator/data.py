@@ -1,0 +1,45 @@
+ADJECTIVES = [
+    "Phantom",
+    "Cursed",
+    "Sneaky",
+    "Haunted",
+    "Rogue",
+    "Mysterious",
+    "Glitchy",
+    "Invisible",
+    "Unruly",
+    "Chaotic",
+    "Midnight",
+    "Wandering",
+    "Unstable",
+    "Recursive",
+]
+
+CREATURES = [
+    "Null Pointer",
+    "Race Condition",
+    "Memory Leak",
+    "Off-by-One",
+    "Infinite Loop",
+    "Stack Overflow",
+    "State Ghost",
+    "Cache Goblin",
+    "CPU Dragon",
+    "Zombie Thread",
+    "Pixel Gremlin",
+    "Latency Kraken",
+    "Config Hydra",
+]
+
+ISSUES = [
+    "Despair",
+    "Confusion",
+    "Doom",
+    "Regret",
+    "Chaos",
+    "Mild Panic",
+    "Unexpected Behavior",
+    "Broken Promises",
+    "Shifting Sands",
+    "Silent Failure",
+]
